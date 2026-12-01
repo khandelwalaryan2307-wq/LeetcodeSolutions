@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0018-4sum) |
 | [0036-valid-sudoku](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0075-sort-colors) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0085-maximal-rectangle) |
 | [0416-partition-equal-subset-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0416-partition-equal-subset-sum) |
@@ -208,5 +210,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0055-jump-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 <!---LeetCode Topics End-->
