@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0456-132-pattern](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0456-132-pattern) |
 | [0540-single-element-in-a-sorted-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0367-valid-perfect-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [3360-stone-removal-game](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/3360-stone-removal-game) |
 ## Stack
