@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [3360-stone-removal-game](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/3360-stone-removal-game) |
@@ -256,4 +257,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0202-happy-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
