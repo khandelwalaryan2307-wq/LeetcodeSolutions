@@ -261,4 +261,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
+## Backtracking
+|  |
+| ------- |
+| [0077-combinations](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0077-combinations) |
 <!---LeetCode Topics End-->
