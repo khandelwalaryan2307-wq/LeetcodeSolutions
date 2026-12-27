@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0202-happy-number) |
+| [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0085-maximal-rectangle) |
 | [0213-house-robber-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0416-partition-equal-subset-sum) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0743-network-delay-time](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0518-coin-change-ii) |
@@ -249,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0518-coin-change-ii) |
 ## Ordered Set
