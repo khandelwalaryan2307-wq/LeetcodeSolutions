@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0213-house-robber-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0229-majority-element-ii) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0377-combination-sum-iv](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0377-combination-sum-iv) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 ## Divide and Conquer
 |  |
@@ -131,10 +134,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0229-majority-element-ii) |
 ## Monotonic Stack
 |  |
 | ------- |
