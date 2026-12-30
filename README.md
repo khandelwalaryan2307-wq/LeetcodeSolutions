@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0202-happy-number) |
 | [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
 | [0319-bulb-switcher](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0319-bulb-switcher) |
+| [0343-integer-break](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [3360-stone-removal-game](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/3360-stone-removal-game) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0213-house-robber-ii) |
 | [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
+| [0343-integer-break](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0343-integer-break) |
 | [0377-combination-sum-iv](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0518-coin-change-ii) |
