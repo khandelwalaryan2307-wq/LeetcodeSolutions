@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0169-majority-element) |
 | [0213-house-robber-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
+| [0221-maximal-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0229-majority-element-ii) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0064-minimum-path-sum) |
 | [0085-maximal-rectangle](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0085-maximal-rectangle) |
 | [0213-house-robber-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0221-maximal-square) |
 | [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0343-integer-break](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0343-integer-break) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0085-maximal-rectangle) |
+| [0221-maximal-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0221-maximal-square) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
