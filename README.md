@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1791-find-center-of-star-graph](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1791-find-center-of-star-graph) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
