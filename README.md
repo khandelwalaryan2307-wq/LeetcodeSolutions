@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0983-minimum-cost-for-tickets](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0983-minimum-cost-for-tickets) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1480-running-sum-of-1d-array) |
+| [1824-minimum-sideway-jumps](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1824-minimum-sideway-jumps) |
 | [1833-maximum-ice-cream-bars](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0983-minimum-cost-for-tickets](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0983-minimum-cost-for-tickets) |
+| [1824-minimum-sideway-jumps](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1824-minimum-sideway-jumps) |
 ## Matrix
 |  |
 | ------- |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0055-jump-game) |
+| [1824-minimum-sideway-jumps](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1824-minimum-sideway-jumps) |
 | [1833-maximum-ice-cream-bars](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1833-maximum-ice-cream-bars) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Complete Knapsack
