@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0169-majority-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0221-maximal-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0221-maximal-square) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0456-132-pattern](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0456-132-pattern) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0209-minimum-size-subarray-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1480-running-sum-of-1d-array) |
 ## Simulation
 |  |
@@ -312,4 +315,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1833-maximum-ice-cream-bars) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
