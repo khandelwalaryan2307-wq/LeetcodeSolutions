@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1480-running-sum-of-1d-array) |
 | [1824-minimum-sideway-jumps](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1824-minimum-sideway-jumps) |
 | [1833-maximum-ice-cream-bars](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1833-maximum-ice-cream-bars) |
+| [1929-concatenation-of-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1929-concatenation-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Two Pointers
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1929-concatenation-of-array) |
 | [3360-stone-removal-game](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/3360-stone-removal-game) |
 | [3894-traffic-signal-color](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
