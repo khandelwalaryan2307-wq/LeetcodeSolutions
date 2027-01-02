@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
+| [1796-second-largest-digit-in-a-string](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0058-length-of-last-word](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0058-length-of-last-word) |
 | [0345-reverse-vowels-of-a-string](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0345-reverse-vowels-of-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
