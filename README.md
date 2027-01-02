@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0217-contains-duplicate) |
 | [0221-maximal-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0229-majority-element-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0377-combination-sum-iv](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0377-combination-sum-iv) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0278-first-bad-version) |
+| [0300-longest-increasing-subsequence](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0367-valid-perfect-square) |
 | [0456-132-pattern](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0456-132-pattern) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0221-maximal-square) |
 | [0279-perfect-squares](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0279-perfect-squares) |
+| [0300-longest-increasing-subsequence](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0322-coin-change) |
 | [0343-integer-break](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0357-count-numbers-with-unique-digits) |
@@ -336,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0278-first-bad-version) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/khandelwalaryan2307-wq/LeetcodeSolutions/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
